@@ -1,0 +1,8 @@
+package com.lino.ebankingbe.exceptions;
+
+public class CustomerNotFoundException extends Exception {
+
+    public CustomerNotFoundException(String message) {
+        super(message);
+    }
+}
